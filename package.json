@@ -34,7 +34,7 @@
     "rollup-plugin-sass": "^1.15.3",
     "rollup-plugin-scss": "^4.0.1",
     "rollup-plugin-serve": "^3.0.0",
-    "sass": "^1.108.2",
+    "sass": "^2.2.0",
     "stylelint": "^18.1.0"
   },
   "prettier": "@fzf404/prettier-config",
